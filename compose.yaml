@@ -1,0 +1,7 @@
+
+services:
+  inventario:
+    build: .
+    container_name: inventario-pytest
+    image: inventario-pytest
+    command: python -m pytest -v
